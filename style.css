@@ -412,7 +412,7 @@ section { padding: 90px 80px; }
 
 .achievement-img {
   width: 100%;
-  height: 200px;
+  height: 70%;
   object-fit: cover;
 }
 
